@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Savon Alep d'ici (40) — P'tite Chipie</title>
+  <meta name="description" content="Savon Alep d'ici (40) — savon artisanal saponifié à froid à base d'huile d'olive et de laurier, fabriqué en Suisse par la P'tite Chipie." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- ===========================================================
+     HEADER (same as homepage)
+     =========================================================== -->
+<header class="header">
+  <div class="container">
+    <div class="header__top">
+      <a href="index.html" class="header__logo" aria-label="P'tite Chipie — accueil">
+        <img src="assets/logo.jpg" alt="P'tite Chipie — savon artisanal" />
+      </a>
+      <form class="header__search" role="search" onsubmit="event.preventDefault();">
+        <input type="search" placeholder="Rechercher dans la boutique" aria-label="Rechercher dans la boutique" />
+        <button type="submit" aria-label="Rechercher">🔍</button>
+      </form>
+      <div class="header__utility">
+        <label class="lang-select" aria-label="Choisir la langue">
+          <span aria-hidden="true">🌐</span>
+          <select>
+            <option value="fr" selected>FR</option>
+            <option value="de">DE</option>
+            <option value="en">EN</option>
+          </select>
+        </label>
+        <a href="#" class="cart-button" aria-label="Voir le panier">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span>CHF 0.00</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Primary nav (directly under header on inner pages) -->
+<nav class="primary-nav" aria-label="Menu principal">
+  <div class="container">
+    <div class="primary-nav__inner">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li class="has-sub">
+          <a href="#">Boutique en ligne</a>
+          <ul class="submenu">
+            <li><a href="#">Savon</a></li>
+            <li><a href="#">Accessoires</a></li>
+            <li><a href="#">Natur'Mel</a></li>
+            <li><a href="#">Coffrets &amp; bons cadeaux</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Savon</a></li>
+        <li><a href="#">Accessoires</a></li>
+        <li><a href="#">Natur'Mel</a></li>
+        <li><a href="#">Coffrets &amp; bons cadeaux</a></li>
+      </ul>
+      <div class="primary-nav__right">
+        <ul>
+          <li><a href="#">Mon compte</a></li>
+          <li><a href="#">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- ===========================================================
+     BREADCRUMB
+     =========================================================== -->
+<div class="breadcrumb">
+  <div class="container">
+    <a href="index.html">Accueil</a>
+    <span class="sep">›</span>
+    <a href="#">Boutique en ligne</a>
+    <span class="sep">›</span>
+    <a href="#">Savon</a>
+    <span class="sep">›</span>
+    <span>Savon Alep d'ici (40)</span>
+  </div>
+</div>
+<!-- ===========================================================
+     PRODUCT TITLE BAND
+     =========================================================== -->
+<section class="product-title-band">
+  <div class="container">
+    <h1>Savon Alep d'ici (40)</h1>
+  </div>
+</section>
+<!-- ===========================================================
+     PRODUCT LAYOUT: main + sidebar
+     =========================================================== -->
+<div class="container">
+  <div class="product-layout">
+    <!-- MAIN COLUMN -->
+    <div>
+      <!-- Product main section: gallery + summary -->
+      <section class="product-main">
+        <!-- Gallery -->
+        <div class="product-gallery" data-product-gallery>
+          <div class="product-gallery__main">
+            <button class="product-gallery__arrow product-gallery__arrow--prev" aria-label="Image précédente">‹</button>
+            <img src="assets/product-main.jpg" alt="Savon Alep d'ici (40) — vue principale" />
+            <button class="product-gallery__arrow product-gallery__arrow--next" aria-label="Image suivante">›</button>
+          </div>
+          <div class="product-gallery__thumbs" role="tablist" aria-label="Autres photos du produit">
+            <button type="button" data-full="assets/product-main.jpg" aria-label="Photo 1">
+              <img src="assets/product-main.jpg" alt="Savon Alep entier" />
+            </button>
+            <button type="button" data-full="assets/product-2.jpg" aria-label="Photo 2">
+              <img src="assets/product-2.jpg" alt="Savon Alep coupé — intérieur" />
+            </button>
+            <button type="button" data-full="assets/product-3.jpg" aria-label="Photo 3">
+              <img src="assets/product-3.jpg" alt="Huile d'olive — matière première" />
+            </button>
+            <button type="button" data-full="assets/product-4.jpg" aria-label="Photo 4">
+              <img src="assets/product-4.jpg" alt="Feuilles de laurier — matière première" />
+            </button>
+          </div>
+        </div>
+        <!-- Summary -->
+        <div class="product-summary">
+          <div class="product-rating">
+            <div>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              — <a href="#reviews">Écrire un commentaire</a>
+            </div>
+            <div class="product-rating__meta">5.0 en moyenne, basé sur 2 avis</div>
+          </div>
+          <div class="product-price">CHF 12.00</div>
+          <form class="product-buy" onsubmit="event.preventDefault();">
+            <input type="number" min="1" value="1" aria-label="Quantité" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </div>
+      </section>
+      <!-- Tabs -->
+      <section class="product-tabs" data-product-tabs>
+        <div class="product-tabs__nav" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="tab-info">Information produit</button>
+          <button role="tab" aria-selected="false" data-tab="tab-specs">Spécifications</button>
+        </div>
+        <div class="product-tabs__panel is-active" id="tab-info" role="tabpanel">
+          <p><strong>Savon Alep d'ici — surgras 40% de laurier — saponifié à froid — 100g environ</strong></p>
+          <p>
+            Le Savon Alep d'ici est notre interprétation locale du célèbre savon d'Alep. Il est fabriqué
+            à la P'tite Chipie selon la méthode traditionnelle de saponification à froid, à partir d'huile
+            d'olive et d'huile de baies de laurier. Le taux élevé de laurier lui confère son parfum
+            caractéristique et ses propriétés apaisantes.
+          </p>
+          <p>
+            Doux et polyvalent, il peut être utilisé pour le visage, le corps et les cheveux. Il convient
+            aux peaux sensibles, réactives ou sujettes aux inconforts.
+          </p>
+          <p><strong>Utilisation :</strong> mouiller le savon, faire mousser entre les mains, appliquer, puis rincer à l'eau claire.</p>
+          <p><strong>Conservation :</strong> conserver dans un endroit sec, aéré et à l'abri de la lumière, sur un porte-savon drainant.</p>
+          <p><strong>Composition :</strong> huile d'olive* saponifiée, eau, huile de baies de laurier* saponifiée, glycérine issue de la saponification. *Ingrédients d'origine naturelle.</p>
+          <p><strong>Ingredients (INCI) :</strong> Sodium Olivate, Aqua, Sodium Laurate, Glycerin, Laurus Nobilis Oil.</p>
+        </div>
+        <div class="product-tabs__panel" id="tab-specs" role="tabpanel">
+          <table class="spec-table">
+            <tbody>
+              <tr><td>surgras</td><td>4/5</td></tr>
+              <tr><td>dureté</td><td>4/5</td></tr>
+              <tr><td>parfum</td><td>3/5</td></tr>
+              <tr><td>mousse</td><td>2/5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <!-- Reviews -->
+      <section class="reviews" id="reviews">
+        <div class="reviews__head">
+          <h3>Avis clients</h3>
+          <div class="reviews__average">Évaluation moyenne : 5.0</div>
+        </div>
+        <div class="reviews__actions">
+          <button class="btn-solid" type="button">Écrire un commentaire</button>
+        </div>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div class="review-card__title">Un savon d'exception</div>
+            <div class="review-card__stars" aria-label="Note : 5 sur 5">★★★★★</div>
+          </div>
+          <p>Un savon très doux qui laisse la peau apaisée. L'odeur du laurier est discrète et agréable, on sent la qualité de la fabrication artisanale.</p>
+          <div class="review-card__meta"><span>Sophie L.</span><span>14 mars 2026</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div class="review-card__title">Parfait pour la peau sensible</div>
+            <div class="review-card__stars" aria-label="Note : 5 sur 5">★★★★★</div>
+          </div>
+          <p>Je l'utilise pour le visage et le corps. Ma peau supporte enfin un savon sans tirailler. Je recommande vivement à celles et ceux qui ont la peau réactive.</p>
+          <div class="review-card__meta"><span>Marc D.</span><span>02 février 2026</span></div>
+        </article>
+      </section>
+    </div>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" aria-label="Autres produits">
+      <section class="sidebar-widget">
+        <h3 class="sidebar-widget__title">★ Produit recommandé</h3>
+        <div class="sidebar-widget__body sidebar-featured">
+          <img src="assets/side-1.jpg" alt="Coffret cadeau P'tite Chipie" />
+          <a href="#">Coffret découverte — 3 savons</a>
+          <div class="price">CHF 32.00</div>
+        </div>
+      </section>
+      <section class="sidebar-widget">
+        <h3 class="sidebar-widget__title">🔥 Produits populaires</h3>
+        <div class="sidebar-widget__body">
+          <ul class="sidebar-list">
+            <li><a href="#">Savon Natur'Mel — miel &amp; avoine</a><div class="price">CHF 11.00</div></li>
+            <li><a href="#">Savon douceur au lait d'amande</a><div class="price">CHF 12.00</div></li>
+            <li><a href="#">Savon au charbon actif</a><div class="price">CHF 12.00</div></li>
+            <li><a href="#">Savon shampooing solide</a><div class="price">CHF 13.00</div></li>
+            <li><a href="#">Savon à la rose de Damas</a><div class="price">CHF 14.00</div></li>
+          </ul>
+        </div>
+      </section>
+      <section class="sidebar-widget">
+        <h3 class="sidebar-widget__title">🏷️ En solde</h3>
+        <div class="sidebar-widget__body">
+          <ul class="sidebar-list">
+            <li>
+              <a href="#">Coffret été — édition limitée</a>
+              <div><span class="price-old">CHF 28.00</span><span class="price">CHF 20.00</span></div>
+            </li>
+            <li>
+              <a href="#">Porte-savon en bois</a>
+              <div><span class="price-old">CHF 12.00</span><span class="price">CHF 8.00</span></div>
+            </li>
+            <li>
+              <a href="#">Savon lavande (fin de série)</a>
+              <div><span class="price-old">CHF 11.00</span><span class="price">CHF 7.50</span></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </aside>
+  </div>
+</div>
+<!-- ===========================================================
+     FOOTER (identical to homepage)
+     =========================================================== -->
+<footer class="footer-columns">
+  <div class="container">
+    <div class="footer-columns__grid">
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Notre philosophie</a></li>
+          <li><a href="#">Points de vente</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Documents</h4>
+        <ul>
+          <li><a href="#">Moyens de paiement</a></li>
+          <li><a href="#">CGV</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Mentions légales / Impressum</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Recevez nos actualités et nouveautés directement par e-mail.</p>
+        <form data-newsletter>
+          <input type="email" required placeholder="votre@adresse.ch" aria-label="Votre adresse e-mail" />
+          <button type="submit">S'abonner</button>
+        </form>
+      </div>
+      <div class="footer-col footer-social">
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2017–2026 P'tite Chipie — Savonnerie artisanale suisse. Tous droits réservés.</p>
+      <p>Fait à la main en Suisse.</p>
+    </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

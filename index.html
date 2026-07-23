@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>P'tite Chipie — Savons artisanaux suisses à froid</title>
+  <meta name="description" content="P'tite Chipie — savonnerie artisanale suisse. Savons saponifiés à froid, accessoires et coffrets, fabriqués à la main avec des ingrédients naturels." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- ===========================================================
+     HEADER (Row 1: logo + search + language + cart)
+     =========================================================== -->
+<header class="header">
+  <div class="container">
+    <div class="header__top">
+      <a href="index.html" class="header__logo" aria-label="P'tite Chipie — accueil">
+        <img src="assets/logo.jpg" alt="P'tite Chipie — savon artisanal" />
+      </a>
+      <form class="header__search" role="search" onsubmit="event.preventDefault();">
+        <input type="search" placeholder="Rechercher dans la boutique" aria-label="Rechercher dans la boutique" />
+        <button type="submit" aria-label="Rechercher">🔍</button>
+      </form>
+      <div class="header__utility">
+        <label class="lang-select" aria-label="Choisir la langue">
+          <span aria-hidden="true">🌐</span>
+          <select>
+            <option value="fr" selected>FR</option>
+            <option value="de">DE</option>
+            <option value="en">EN</option>
+          </select>
+        </label>
+        <a href="#" class="cart-button" aria-label="Voir le panier">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span>CHF 0.00</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ===========================================================
+     HERO SLIDER (full-width, above menu)
+     =========================================================== -->
+<section class="hero-slider" data-hero-slider aria-roledescription="carrousel" aria-label="Bannière P'tite Chipie">
+  <div class="hero-slider__track">
+    <div class="hero-slider__slide" role="group" aria-label="1 sur 3">
+      <img src="assets/hero-1.jpg" alt="Savon artisanal sur lin naturel avec brins de lavande" />
+      <div class="hero-slider__caption">
+        <h2>Savons saponifiés à froid</h2>
+        <p>Fabriqués à la main en Suisse, avec des ingrédients naturels.</p>
+      </div>
+    </div>
+    <div class="hero-slider__slide" role="group" aria-label="2 sur 3">
+      <img src="assets/hero-2.jpg" alt="Barres de savon artisanal empilées sur planche en bois" />
+      <div class="hero-slider__caption">
+        <h2>Boutique en ligne</h2>
+        <p>Savons, accessoires, Natur'Mel et coffrets cadeaux.</p>
+      </div>
+    </div>
+    <div class="hero-slider__slide" role="group" aria-label="3 sur 3">
+      <img src="assets/content-soap.jpg" alt="Savon artisanal texturé sur linge en lin" />
+      <div class="hero-slider__caption">
+        <h2>Le geste juste, la matière brute</h2>
+        <p>Une savonnerie familiale, une gamme pensée pour le quotidien.</p>
+      </div>
+    </div>
+  </div>
+  <button class="hero-slider__arrow hero-slider__arrow--prev" aria-label="Précédent">‹</button>
+  <button class="hero-slider__arrow hero-slider__arrow--next" aria-label="Suivant">›</button>
+  <div class="hero-slider__dots" role="tablist" aria-label="Sélectionner la diapositive"></div>
+</section>
+<!-- ===========================================================
+     PRIMARY NAV (below hero, following reference layout)
+     =========================================================== -->
+<nav class="primary-nav" aria-label="Menu principal">
+  <div class="container">
+    <div class="primary-nav__inner">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li class="has-sub">
+          <a href="#">Boutique en ligne</a>
+          <ul class="submenu">
+            <li><a href="#">Savon</a></li>
+            <li><a href="#">Accessoires</a></li>
+            <li><a href="#">Natur'Mel</a></li>
+            <li><a href="#">Coffrets &amp; bons cadeaux</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Savon</a></li>
+        <li><a href="#">Accessoires</a></li>
+        <li><a href="#">Natur'Mel</a></li>
+        <li><a href="#">Coffrets &amp; bons cadeaux</a></li>
+      </ul>
+      <div class="primary-nav__right">
+        <ul>
+          <li><a href="#">Mon compte</a></li>
+          <li><a href="#">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- ===========================================================
+     LONG-FORM CONTENT
+     =========================================================== -->
+<main>
+  <article class="long-content">
+    <div class="long-content__inner">
+      <h1>P'tite Chipie — Savonnerie artisanale</h1>
+      <h2>Savons suisses faits main</h2>
+      <p>
+        La P'tite Chipie est une savonnerie artisanale suisse. Chaque savon est fabriqué à la main,
+        par petites séries, selon la méthode de saponification à froid. Cette technique douce préserve
+        les qualités des huiles végétales et produit naturellement de la glycérine, pour une peau nourrie
+        et respectée.
+      </p>
+      <p>
+        La gamme est pensée pour accompagner le quotidien : soins du visage, du corps, des mains et des
+        cheveux, ainsi que des accessoires et des coffrets à offrir. Tous les savons sont composés
+        d'ingrédients naturels, choisis avec soin, sans huile de palme ni parfum de synthèse.
+      </p>
+      <figure class="long-content__figure">
+        <img src="assets/content-soap.jpg" alt="Gros plan sur un savon artisanal texturé posé sur du lin" />
+        <figcaption>Un savon, une matière, un geste</figcaption>
+      </figure>
+      <h2>Une fabrication à froid</h2>
+      <p>
+        La saponification à froid consiste à mélanger, à température ambiante, des huiles et beurres
+        végétaux à une solution alcaline. La réaction chimique — la saponification — se déroule
+        lentement, sans apport de chaleur. Le savon obtenu conserve toute la glycérine naturellement
+        produite, ainsi qu'un surgras d'huiles non transformées qui protègent la peau.
+      </p>
+      <p>
+        Après le moulage, chaque savon est coupé à la main, puis mis à sécher pendant plusieurs
+        semaines. Cette cure permet d'obtenir un savon dur, doux et de longue durée.
+      </p>
+      <h2>Les valeurs de la P'tite Chipie</h2>
+      <ul>
+        <li>Fabrication <strong>artisanale</strong> et <strong>manuelle</strong>, en Suisse</li>
+        <li>Recettes originales et formulées avec soin</li>
+        <li>Ingrédients <strong>naturels</strong>, majoritairement d'origine végétale</li>
+        <li>Sans huile de palme, sans parfum de synthèse, sans EDTA</li>
+        <li>Parfum uniquement avec des huiles essentielles, lorsque le savon est parfumé</li>
+        <li>Emballages <strong>minimalistes</strong>, dans une démarche de <strong>durabilité</strong></li>
+        <li>Respect du vivant et de l'environnement</li>
+      </ul>
+      <h2>Boutique en ligne</h2>
+      <p>
+        Découvrez l'ensemble de la gamme dans la <a href="#">boutique en ligne</a> : savons, accessoires,
+        gamme Natur'Mel et coffrets cadeaux. Les commandes sont préparées avec attention et expédiées
+        depuis la savonnerie.
+      </p>
+    </div>
+  </article>
+</main>
+<!-- ===========================================================
+     FOOTER (4-column layout)
+     =========================================================== -->
+<footer class="footer-columns">
+  <div class="container">
+    <div class="footer-columns__grid">
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Notre philosophie</a></li>
+          <li><a href="#">Points de vente</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Documents</h4>
+        <ul>
+          <li><a href="#">Moyens de paiement</a></li>
+          <li><a href="#">CGV</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Mentions légales / Impressum</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Recevez nos actualités et nouveautés directement par e-mail.</p>
+        <form data-newsletter>
+          <input type="email" required placeholder="votre@adresse.ch" aria-label="Votre adresse e-mail" />
+          <button type="submit">S'abonner</button>
+        </form>
+      </div>
+      <div class="footer-col footer-social">
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2017–2026 P'tite Chipie — Savonnerie artisanale suisse. Tous droits réservés.</p>
+      <p>Fait à la main en Suisse.</p>
+    </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
